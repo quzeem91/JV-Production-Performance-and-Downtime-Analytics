@@ -16,14 +16,6 @@ How closely is production meeting target, and which regions, assets, and downtim
 - Make planned and unplanned downtime visible alongside production.
 - Provide interactive filtering by year, product, and operational dimensions.
 
-## Key findings
-
-- **179,496,245.22 bbl** actual production against **186,703,236.00 bbl** target: **96.14% achievement**, a shortfall of **7,206,990.78 bbl**.
-- **20,700 hours** total downtime: **10,792 planned** and **9,908 unplanned**. Unplanned downtime represents **47.86%** of total downtime.
-- **Western Basin** has the highest regional production achievement at **99.77%**.
-- **Central Basin** has the lowest achievement at **93.05%** and the highest unplanned downtime in the regional comparison, at **3,840 hours** (**57.14%** of its downtime).
-- **Coastal Belt** has the highest actual production among the four displayed regions: **60,289,858.20 bbl**.
-
 
 ## Report pages
 
@@ -31,11 +23,12 @@ How closely is production meeting target, and which regions, assets, and downtim
 
 ### Executive Summary
 
-![JV3 Production Performance Dashboard — Executive Summary](images/executive-summary.png)
+[![JV3 Production Performance Dashboard — Executive Summary](images/executive-summary.png)](https://app.powerbi.com/view?r=eyJrIjoiNDBlMWRkYTYtNGE1ZS00NDRlLWE3ZjctYjJiODE5MDBmODk4IiwidCI6IjViMmFkZmYyLTdkMzctNDcyMS05M2FiLTYyNGZmMDYyNmRjMCJ9)
+
 
 ### Downtime Analysis
 
-![JV3 Production Performance Dashboard — Downtime Analysis](images/downtime-analysis.png)
+[![JV3 Production Performance Dashboard — Downtime Analysis](images/downtime-analysis.png)](https://app.powerbi.com/view?r=eyJrIjoiNDBlMWRkYTYtNGE1ZS00NDRlLWE3ZjctYjJiODE5MDBmODk4IiwidCI6IjViMmFkZmYyLTdkMzctNDcyMS05M2FiLTYyNGZmMDYyNmRjMCJ9)
 
 ## Data model
 
@@ -52,28 +45,23 @@ The model uses `FactProduction` as the production and downtime fact table, relat
 
 Active many-to-one relationships connect `FactProduction` to `DimAsset`, `DimProduct`, and `Date`, with single-direction filtering toward the fact table.
 
-### Core DAX measures
-
-- Actual Production (bbl)
-- Target Production (bbl)
-- Production Variance (bbl)
-- Production Variance %
-- Production Achievement %
-- Planned Downtime (Hrs)
-- Unplanned Downtime (Hrs)
-- Total Downtime (Hrs)
-- Unplanned Downtime %
-- Achievement Colour
-- Zero
 
 
-## Project links
 
-- **Live report:** [Add Power BI Service link, if published]
-- **PBIX file:** [Add repository-relative path or approved download link]
-- **PDF export:** [Add repository-relative path or approved download link]
-- **DAX documentation:** [Add path, e.g. `docs/DAX.md`, when available]
-- **Profile:** [Add your GitHub or professional profile URL]
+## Access Report & Project Files📥
+
+-  **Interactive Report:** 📊 [Open Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiNDBlMWRkYTYtNGE1ZS00NDRlLWE3ZjctYjJiODE5MDBmODk4IiwidCI6IjViMmFkZmYyLTdkMzctNDcyMS05M2FiLTYyNGZmMDYyNmRjMCJ9)
+-  **Power BI File:** 💻 [Download PBIX](report/Pizza-Sales-and-Target-Performance.pbix)
+-  **DAX Documentation:** 🧮 [View DAX Reference](docs/DAX-Reference.docx)
+
+
+## 👨‍💻 Author
+
+**Quzeem Olamide**
+
+Data & BI Analyst
+
+🌐 [Portfolio](https://quzeem91.github.io) · 💼 [LinkedIn](https://linkedin.com/in/olamidequzeem91) · 🐙 [GitHub](https://github.com/quzeem91)
 
 
 
