@@ -2,6 +2,7 @@
 
 An interactive Power BI report for monitoring production against target and examining downtime across assets, regions, joint ventures, and products. It highlights where production is falling short and where operational teams may need to investigate reliability.
 
+[![JV3 Production Performance Dashboard — Executive Summary](Assets/executive-summary.png)](https://app.powerbi.com/view?r=eyJrIjoiNDBlMWRkYTYtNGE1ZS00NDRlLWE3ZjctYjJiODE5MDBmODk4IiwidCI6IjViMmFkZmYyLTdkMzctNDcyMS05M2FiLTYyNGZmMDYyNmRjMCJ9)
 
 ## Business question
 
@@ -9,7 +10,7 @@ How closely is production meeting target, and which regions, assets, and downtim
 
 **Reporting period:** January 2023–December 2025  
 
-## Objectives
+## Report Objectives
 
 - Compare actual production with target and track achievement over time.
 - Identify regional and asset-level performance differences.
@@ -23,12 +24,12 @@ How closely is production meeting target, and which regions, assets, and downtim
 
 ### Executive Summary
 
-[![JV3 Production Performance Dashboard — Executive Summary](images/executive-summary.png)](https://app.powerbi.com/view?r=eyJrIjoiNDBlMWRkYTYtNGE1ZS00NDRlLWE3ZjctYjJiODE5MDBmODk4IiwidCI6IjViMmFkZmYyLTdkMzctNDcyMS05M2FiLTYyNGZmMDYyNmRjMCJ9)
+[![JV3 Production Performance Dashboard — Executive Summary](Assets/executive-summary.png)](https://app.powerbi.com/view?r=eyJrIjoiNDBlMWRkYTYtNGE1ZS00NDRlLWE3ZjctYjJiODE5MDBmODk4IiwidCI6IjViMmFkZmYyLTdkMzctNDcyMS05M2FiLTYyNGZmMDYyNmRjMCJ9)
 
 
 ### Downtime Analysis
 
-[![JV3 Production Performance Dashboard — Downtime Analysis](images/downtime-analysis.png)](https://app.powerbi.com/view?r=eyJrIjoiNDBlMWRkYTYtNGE1ZS00NDRlLWE3ZjctYjJiODE5MDBmODk4IiwidCI6IjViMmFkZmYyLTdkMzctNDcyMS05M2FiLTYyNGZmMDYyNmRjMCJ9)
+[![JV3 Production Performance Dashboard — Downtime Analysis](Assets/downtime-analysis.png)](https://app.powerbi.com/view?r=eyJrIjoiNDBlMWRkYTYtNGE1ZS00NDRlLWE3ZjctYjJiODE5MDBmODk4IiwidCI6IjViMmFkZmYyLTdkMzctNDcyMS05M2FiLTYyNGZmMDYyNmRjMCJ9)
 
 ## Data model
 
@@ -51,8 +52,8 @@ Active many-to-one relationships connect `FactProduction` to `DimAsset`, `DimPro
 ## Access Report & Project Files📥
 
 -  **Interactive Report:** 📊 [Open Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiNDBlMWRkYTYtNGE1ZS00NDRlLWE3ZjctYjJiODE5MDBmODk4IiwidCI6IjViMmFkZmYyLTdkMzctNDcyMS05M2FiLTYyNGZmMDYyNmRjMCJ9)
--  **Power BI File:** 💻 [Download PBIX](report/Pizza-Sales-and-Target-Performance.pbix)
--  **DAX Documentation:** 🧮 [View DAX Reference](docs/DAX-Reference.docx)
+-  **Power BI File:** 💻 [Download PBIX](Assets/jv-production-and-downtime-report.pbix)
+
 
 
 ## 👨‍💻 Author
