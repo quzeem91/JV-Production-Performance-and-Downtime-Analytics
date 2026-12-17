@@ -1,6 +1,6 @@
 # JV Production Performance & Downtime Analytics
 
-An interactive Power BI report for monitoring production against target and examining downtime across assets, regions, joint ventures, and products. It highlights where production is falling short and where operational teams may need to investigate reliability.
+An interactive Power BI report for monitoring oil and condensate production against target and examining downtime across assets, regions, joint ventures, and product types. It pinpoints production shortfalls and flags reliability issues for operational teams to investigate.
 
 [![JV3 Production Performance Dashboard — Executive Summary](Assets/executive-summary.png)](https://app.powerbi.com/view?r=eyJrIjoiNDBlMWRkYTYtNGE1ZS00NDRlLWE3ZjctYjJiODE5MDBmODk4IiwidCI6IjViMmFkZmYyLTdkMzctNDcyMS05M2FiLTYyNGZmMDYyNmRjMCJ9)
 
